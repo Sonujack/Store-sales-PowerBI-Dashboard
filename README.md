@@ -49,8 +49,6 @@ Displays **six horizontal bar charts** side by side showing:
 - **Top 5 Products by Profit**
 - **Bottom 5 Products by Profit**
 
-> 💡 DAX used for dynamic Top N / Bottom N ranking using `RANKX()` and calculated measures.
-
 ---
 
 ### Page 2 — Overview Sales
