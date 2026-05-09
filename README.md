@@ -38,8 +38,7 @@ The report uses a **Star Schema** with the following tables:
 ## 📊 Dashboard Pages
 
 ### Page 1 — Top/Bottom 5 Analysis
-
-![Top/Bottom 5 Analysis](screenshots/page1_topbottom5.png)
+![Top Bottom Analysis](images/top_bottom_5_analysis.png)
 
 Displays **six horizontal bar charts** side by side showing:
 
