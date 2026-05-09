@@ -168,12 +168,12 @@ Store-Sales-PowerBI/
 ├── StoreReport.pbix         # Power BI report file
 ├── README.md                # Project documentation
 │
-└── screenshots/
-    ├── page1_topbottom5.png
-    ├── page2_overview.png
-    ├── page3_comparison.png
-    ├── page4_editinteraction.png
-    └── page5_tablevisual.png
+└──images/
+    ├── Comparsion Sales.png
+    ├── Edit Interaction.png
+    ├── Overview Sales.png
+    ├── Table Visual
+    └── Top & Bottom 5 analysis.png
 ```
 
 ---
@@ -198,16 +198,8 @@ Store-Sales-PowerBI/
 
 ---
 
-## 📌 Key Insights
-
-- 📱 **Apple iPhone 14** is the top product by both Sales and Profit
-- 🧴 **Tupperware Lunch Box** has the highest volume in bottom products but still generates significant sales (~26K)
-- 🏙️ Major sales concentration in metro cities — **Delhi, Mumbai, Bangalore**
-- 🏷️ **Weekend Flash Sale** offers the highest average discount (~23K avg discount value)
-- 📈 Sales show consistent growth from 2020–2024 with visible seasonal peaks
-
----
-
 ## 👤 Author
+
+**Sonu Kumar**
 
 Built as part of a Power BI data visualization project using retail store transactional data.
