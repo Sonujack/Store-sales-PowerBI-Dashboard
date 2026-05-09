@@ -55,7 +55,7 @@ Displays **six horizontal bar charts** side by side showing:
 
 ### Page 2 — Overview Sales
 
-![Overview Sales](screenshots/page2_overview.png)
+![Overview Sales](images/Overview%20Sales.png)
 
 A summary page with four key visuals:
 
@@ -70,7 +70,7 @@ A summary page with four key visuals:
 
 ### Page 3 — Comparison Sales & Profits
 
-![Top Bottom Analysis](images/top_bottom_5_analysis.png)
+![Comparison Sales Profits](images/Comparsion%20Sales.png)
 
 An interactive **period comparison page** that lets users select two independent date ranges and compare:
 
@@ -85,8 +85,7 @@ Two separate **date slicer controls** (Date Filter 1 and Date Filter 2) drive th
 ---
 
 ### Page 4 — Edit Interaction (Period Comparison — Alternate Layout)
-
-![Edit Interaction](screenshots/page4_editinteraction.png)
+![Edit Interaction](images/Edit%20Interaction.png)
 
 An alternate layout of the comparison page showing **side-by-side panels**:
 
@@ -100,7 +99,7 @@ This page demonstrates **Edit Interactions** used in Power BI to control which v
 
 ### Page 5 — Table Visual (Order Detail)
 
-![Table Visual](screenshots/page5_tablevisual.png)
+![Table Visual](images/Table%20Visual.png)
 
 A fully filterable **order-level detail table** displaying every transaction with:
 
